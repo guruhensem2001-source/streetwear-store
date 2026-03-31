@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Streetwear Store</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#0a0a0a] font-sans text-white selection:bg-yellow-400 selection:text-black">
+  <nav class="sticky top-0 z-50 flex items-center justify-between border-b border-white/10 bg-[#0a0a0a]/90 p-6 backdrop-blur-xl">
+    <div class="flex items-center gap-2 group cursor-pointer">
+      <div class="flex h-8 w-8 items-center justify-center rounded-full bg-white group-hover:bg-yellow-400 transition-colors">
+        <span class="text-black font-black text-xs">⚡</span>
+      </div>
+      <span class="text-xl font-black tracking-tighter">RARE_GENUS</span>
+    </div>
+    <div class="hidden gap-8 text-[10px] font-bold tracking-[0.3em] md:flex">
+      <a href="#" class="transition hover:text-yellow-400 uppercase">New Drops</a>
+      <a href="#" class="transition hover:text-yellow-400 uppercase">Archive</a>
+    </div>
+    <div class="relative cursor-pointer">
+       <span class="text-lg">🛍️</span>
+       <span class="absolute -right-2 -top-2 flex h-4 w-4 items-center justify-center rounded-full bg-yellow-400 text-[8px] font-bold text-black">0</span>
+    </div>
+  </nav>
+
+  <section class="relative flex h-[80vh] flex-col items-center justify-center overflow-hidden px-4 text-center">
+    <div class="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 select-none font-black leading-none opacity-[0.03]" style="font-size: 20vw;">STREETWEAR</div>
+    <div class="z-10">
+      <h1 class="mb-8 text-7xl font-black italic tracking-tighter leading-[0.8] md:text-[120px]">DESIGN<br/>WITHOUT<br/>LIMITS</h1>
+      <button class="bg-yellow-400 px-12 py-5 text-[10px] font-black uppercase tracking-widest text-black transition-all hover:bg-white">Shop Now</button>
+    </div>
+  </section>
+
+  <section class="mx-auto max-w-7xl px-6 py-24">
+    <h2 class="text-4xl font-black italic tracking-tighter mb-12">CURRENT_STOCK</h2>
+    <div class="grid grid-cols-1 gap-1 md:grid-cols-2 lg:grid-cols-4">
+      <div class="group relative border border-white/5 bg-[#111] overflow-hidden p-4">
+        <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=800" class="grayscale transition-all group-hover:grayscale-0 group-hover:scale-105 duration-700">
+        <div class="mt-4 flex justify-between uppercase font-bold text-[10px] tracking-widest text-zinc-400">
+            <span>Cyber Hoodie</span>
+            <span>$120</span>
+        </div>
+        <button class="w-full mt-4 border border-white/10 py-3 text-[9px] font-black tracking-widest hover:bg-yellow-400 hover:text-black">ADD_TO_BAG</button>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
